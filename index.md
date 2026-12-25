@@ -1,7 +1,7 @@
 <!-- en -->
 # Lapa Terms of Use
 
-Effective 4 November 2026.
+Effective 26 December 2026.
 
 Lapa is a dog training app: 40 skills in 4 courses, step by step, with a picture for every step, repeats on a schedule and a clicker button. It is published by Maksim Khoroshilov, individual entrepreneur (IE), Armenia. These terms are the agreement between you and us: they say how you may use the app and what happens when you buy the full course in it. By installing the app or buying in it, you accept these terms. Downloading and payment go through Google Play, under Google Play’s own terms. What happens to your data is explained in the privacy policy: https://lapa-app.github.io/privacy/
 
@@ -11,7 +11,7 @@ The app is published by Maksim Khoroshilov, individual entrepreneur (IE), Armeni
 
 ## What the app does
 
-Lapa helps you train your dog at home, step by step and without punishment. It has 40 skills in four courses: “First commands”, “Puppy at home”, “Out and about” and “Tricks”. Every skill has a goal, a list of what you need, four to six steps with a picture for each step, common mistakes and when to move on; the skills of the first three courses also say when to stop and see a trainer or a vet. The “Today” screen shows which skills to repeat and when. The clicker button makes the click sound. You can keep a profile of your dog with a photo. Your progress is saved in a file on your phone, and you can send that file to another phone. The lessons, the repeats, the clicker and the profile work without the internet; there is no account and no sign-up. The only thing on your phone that goes online for Lapa is the Google Play app, when Lapa asks it about the purchase: the price of the full course and whether you have bought it. What the app sends and what it doesn’t is explained in the privacy policy.
+Lapa helps you train your dog at home, step by step and without punishment. It has 40 skills in four courses: “First commands”, “Puppy at home”, “Out and about” and “Tricks”. Every skill has a goal, a list of what you need, four to six steps with a picture for each step, common mistakes and when to move on; the skills of the first three courses also say when to stop and see a trainer or a vet. The “Today” screen shows which skills to repeat and when. The clicker button makes the click sound. You can keep a profile of your dog with a photo. Your progress is saved in a file on your phone, and you can send that file to another phone. The lessons, the repeats, the clicker and the profile work without the internet; there is no account and no sign-up. The Google Play app on your phone goes online for Lapa when Lapa asks it about the purchase: the price of the full course and whether you have bought it. Lapa itself sends only anonymous step counters, which show which steps people reach, and you can turn them off in “Settings”. What the app sends and what it doesn’t is explained in the privacy policy.
 
 ## What is free and what you pay for
 
@@ -72,7 +72,7 @@ If you have a question about these terms or about a purchase, write to mvkhorosh
 <!-- ru -->
 # Условия использования приложения Lapa
 
-Действует с 4 ноября 2026 года.
+Действует с 26 декабря 2026 года.
 
 Lapa — приложение для дрессировки собак: 40 навыков в 4 курсах, шаг за шагом, с картинкой на каждый шаг, повторами по расписанию и кнопкой кликера. Его выпускает ИП Максим Хорошилов (Maksim Khoroshilov, IE), Армения. Эти условия — договор между вами и нами: в них сказано, как пользоваться приложением и что происходит, когда вы покупаете в нём полный курс. Когда вы устанавливаете приложение или покупаете в нём, вы принимаете эти условия. Скачивание и оплата проходят через Google Play по условиям Google Play. Что происходит с вашими данными, говорит политика конфиденциальности: https://lapa-app.github.io/privacy/
 
@@ -84,7 +84,7 @@ Lapa — приложение для дрессировки собак: 40 на�
 
 ## Что делает приложение
 
-Lapa помогает вам дрессировать собаку дома — шаг за шагом и без наказаний. В приложении 40 навыков в четырёх курсах: «Первые команды», «Щенок дома», «На улице» и «Трюки». У каждого навыка есть цель, список того, что понадобится, четыре-шесть шагов с картинкой на каждый шаг, частые ошибки и когда переходить дальше; в навыках первых трёх курсов ещё сказано, когда остановиться и обратиться к кинологу или ветеринару. Экран «Сегодня» показывает, какие навыки повторить и когда. Кнопка кликера издаёт щелчок. Вы можете вести профиль собаки с фото. Ваш прогресс хранится в файле на телефоне, и этот файл вы можете отправить на другой телефон. Уроки, повторы, кликер и профиль работают без интернета; аккаунта и регистрации нет. Единственное, что на вашем телефоне выходит в интернет ради Lapa, — приложение Google Play, когда Lapa спрашивает его о покупке: сколько стоит полный курс и купили ли вы его. Что приложение отправляет и что нет, сказано в политике конфиденциальности.
+Lapa помогает вам дрессировать собаку дома — шаг за шагом и без наказаний. В приложении 40 навыков в четырёх курсах: «Первые команды», «Щенок дома», «На улице» и «Трюки». У каждого навыка есть цель, список того, что понадобится, четыре-шесть шагов с картинкой на каждый шаг, частые ошибки и когда переходить дальше; в навыках первых трёх курсов ещё сказано, когда остановиться и обратиться к кинологу или ветеринару. Экран «Сегодня» показывает, какие навыки повторить и когда. Кнопка кликера издаёт щелчок. Вы можете вести профиль собаки с фото. Ваш прогресс хранится в файле на телефоне, и этот файл вы можете отправить на другой телефон. Уроки, повторы, кликер и профиль работают без интернета; аккаунта и регистрации нет. Приложение Google Play на вашем телефоне выходит в интернет ради Lapa, когда Lapa спрашивает его о покупке: сколько стоит полный курс и купили ли вы его. Сама Lapa отправляет только обезличенные счётчики шагов — до каких шагов доходят люди, — и их можно выключить в «Настройках». Что приложение отправляет и что нет, сказано в политике конфиденциальности.
 
 ## Что бесплатно и за что платят
 
@@ -145,7 +145,7 @@ Lapa — курс, который вы проходите сами. Прилож
 <!-- es -->
 # Condiciones de uso de la aplicación Lapa
 
-En vigor desde el 4 de noviembre de 2026.
+En vigor desde el 26 de diciembre de 2026.
 
 Lapa es una aplicación de adiestramiento canino: 40 habilidades en 4 cursos, paso a paso, con una imagen en cada paso, repasos programados y un botón de clicker. La publica Maksim Khoroshilov, empresario individual (IE), Armenia. Estas condiciones son el acuerdo entre tú y nosotros: dicen cómo puedes usar la aplicación y qué pasa cuando compras en ella el curso completo. Al instalar la aplicación o comprar en ella, aceptas estas condiciones. La descarga y el pago se hacen a través de Google Play, según las condiciones de Google Play. Lo que pasa con tus datos lo explica la política de privacidad: https://lapa-app.github.io/privacy/
 
@@ -157,7 +157,7 @@ La aplicación la publica Maksim Khoroshilov, empresario individual (IE), Armeni
 
 ## Qué hace la aplicación
 
-Lapa te ayuda a adiestrar a tu perro en casa, paso a paso y sin castigos. Tiene 40 habilidades en cuatro cursos: «Primeras órdenes», «Cachorro en casa», «En la calle» y «Trucos». Cada habilidad tiene un objetivo, una lista de lo que necesitas, de cuatro a seis pasos con una imagen en cada paso, los errores frecuentes y cuándo avanzar; las habilidades de los tres primeros cursos también dicen cuándo parar y acudir a un adiestrador o a un veterinario. La pantalla «Hoy» muestra qué habilidades repasar y cuándo. El botón de clicker hace el sonido del clic. Puedes llevar un perfil de tu perro con una foto. Tu progreso se guarda en un archivo en tu teléfono, y ese archivo lo puedes enviar a otro teléfono. Las lecciones, los repasos, el clicker y el perfil funcionan sin internet; no hay cuenta ni registro. Lo único de tu teléfono que se conecta a internet cuando usas Lapa es la aplicación Google Play, cuando Lapa le pregunta por la compra: el precio del curso completo y si ya lo compraste. Lo que la aplicación envía y lo que no, lo explica la política de privacidad.
+Lapa te ayuda a adiestrar a tu perro en casa, paso a paso y sin castigos. Tiene 40 habilidades en cuatro cursos: «Primeras órdenes», «Cachorro en casa», «En la calle» y «Trucos». Cada habilidad tiene un objetivo, una lista de lo que necesitas, de cuatro a seis pasos con una imagen en cada paso, los errores frecuentes y cuándo avanzar; las habilidades de los tres primeros cursos también dicen cuándo parar y acudir a un adiestrador o a un veterinario. La pantalla «Hoy» muestra qué habilidades repasar y cuándo. El botón de clicker hace el sonido del clic. Puedes llevar un perfil de tu perro con una foto. Tu progreso se guarda en un archivo en tu teléfono, y ese archivo lo puedes enviar a otro teléfono. Las lecciones, los repasos, el clicker y el perfil funcionan sin internet; no hay cuenta ni registro. La aplicación Google Play de tu teléfono se conecta a internet para Lapa cuando Lapa le pregunta por la compra: el precio del curso completo y si ya lo compraste. Lapa en sí solo envía contadores de pasos anónimos, que muestran a qué pasos llega la gente, y puedes desactivarlos en «Ajustes». Lo que la aplicación envía y lo que no, lo explica la política de privacidad.
 
 ## Qué es gratis y qué se paga
 
